@@ -1,0 +1,10 @@
+a={
+    "Naruto":45,
+    "Jinwoo":56,
+    "Kira":99,
+    "El":99,
+    "list":[43,54,76]
+}
+print(a["Naruto"])
+print(a["list"])
+print((a),type(a))
